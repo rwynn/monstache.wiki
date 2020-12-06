@@ -36,7 +36,7 @@ RUN mkdir /app
 
 WORKDIR /app
 
-RUN git clone --depth 1 --branch v6.7.1 https://github.com/rwynn/monstache.git .
+RUN git clone --depth 1 --branch v6.7.2 https://github.com/rwynn/monstache.git .
 
 COPY ./plugin.go .
 
