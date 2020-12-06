@@ -1,5 +1,3 @@
-## Build and run a monstache docker container image with an embedded go plugin
-
 Given a folder with contents...
 ```
 Dockerfile  plugin.go
