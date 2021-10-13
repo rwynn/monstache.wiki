@@ -1,0 +1,2 @@
+
+[Guide to using monstache with Amazon DocumentDB](https://medium.com/@miracoece2008/data-synchronization-between-aws-documentdb-open-distro-elastic-search-using-monstache-connector-c6bed4da73ea) by Ponnusamy C
