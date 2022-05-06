@@ -32,13 +32,13 @@ Dockerfile as...
 # Step 1: Build the app and plugin
 ####################################################################################################
 
-FROM rwynn/monstache-builder-cache-rel6:1.0.6 AS build-app
+FROM rwynn/monstache-builder-cache-rel6:1.0.7 AS build-app
 
 RUN mkdir /app
 
 WORKDIR /app
 
-RUN git clone --depth 1 --branch v6.7.6 https://github.com/rwynn/monstache.git .
+RUN git clone --depth 1 --branch v6.7.7 https://github.com/rwynn/monstache.git .
 
 COPY ./plugin.go .
 
@@ -50,7 +50,7 @@ RUN go build -buildmode=plugin -o build/plugin.so plugin.go
 # Step 2: Copy output build files to an alpine image
 ####################################################################################################
 
-FROM rwynn/monstache-alpine:3.12.1 AS final
+FROM rwynn/monstache-alpine:3.15.0 AS final
 
 ENTRYPOINT ["/bin/monstache"]
 
