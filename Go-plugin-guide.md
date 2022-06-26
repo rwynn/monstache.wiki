@@ -9,7 +9,7 @@ plugin.go as...
 ```golang
 package main
 import (
-	"github.com/rwynn/monstache/monstachemap"
+	"github.com/rwynn/monstache/v6/monstachemap"
 	"strings"
 )
 // a plugin to convert document values to uppercase
@@ -38,7 +38,7 @@ RUN mkdir /app
 
 WORKDIR /app
 
-RUN git clone --depth 1 --branch v6.7.7 https://github.com/rwynn/monstache.git .
+RUN git clone --depth 1 --branch v6.7.10 https://github.com/rwynn/monstache.git .
 
 COPY ./plugin.go .
 
