@@ -31,7 +31,6 @@ Dockerfile as...
 
 FROM golang:1.24.4-alpine3.21 AS build
 WORKDIR /src
-ARG TARGETOS TARGETARCH
 RUN --mount=target=. \
     --mount=type=cache,target=/root/.cache/go-build \
     --mount=type=cache,target=/go/pkg \
@@ -40,6 +39,11 @@ RUN --mount=target=. \
 
 FROM rwynn/monstache:6.7.22
 COPY --from=build out/plugin.so /bin
+```
+
+Generate a go.mod
+```bash
+go mod init github.com/rwynn/monstache/v6
 ```
 
 Build the image...
